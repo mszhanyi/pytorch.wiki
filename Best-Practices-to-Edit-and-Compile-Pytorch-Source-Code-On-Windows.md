@@ -48,12 +48,10 @@ In this section, I'll demo I'll demo how to add one printf in test/cpp/api/nn_ut
    ![open test_api.exe as solution](image/testapi.png)
 3. Open Setup.py or any other source file, then it starts loading all source files right away. The Visul Studio should look like the below snapshot.
    ![load source code](image/vschromium.png)
-4. Add one printf in test/cpp/api/nn_utils.cpp as below, and `run python ../tools/build_libtorch.py` to recompile.
-
-Since increment build with Ninja for Pytorch has been supported on Windows.
-
-For such small change, It only takes about one minute to compile.
-   ![Printf](image/printf.png)
+4. Add one printf in test/cpp/api/nn_utils.cpp as below, and `run python ../tools/build_libtorch.py` to recompile.<br>
+   Since increment build with Ninja for Pytorch has been supported on Windows.
+   For such small change, It only takes about one minute to compile.
+   ![Printf](image/printf.png) <br>
 5. Then, we could add a breakpoint and click *Start* to debug it.
    To save time, we could add a gtest_filter.
    ![gtest_filter](image/gtestfilter.png)
