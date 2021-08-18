@@ -1,4 +1,4 @@
-[[Page Maintainers | Best Practice to Edit, Compile and Debug PyTorch Source Code On Windows]]:: @mszhanyi
+[[Page Maintainers | Best Practices to Edit and Compile Pytorch Source Code On Windows]]:: @mszhanyi
 
 ## Goals
 In this wiki, I'll introduce best practices to work with PyTorch C++ Source code on Windows. To some extent, developers could get the better experience with Visual Studio than on Linux.
