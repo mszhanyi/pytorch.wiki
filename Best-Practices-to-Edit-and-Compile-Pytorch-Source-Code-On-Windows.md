@@ -42,7 +42,7 @@ build_libtorch/
 ```
 
 ## Example
-In this section, I'll demo I'll demo how to add one printf in test/cpp/api/nn_utils.cpp,  compile  and debug it.
+In this section, I'll demo how to add one printf in test/cpp/api/nn_utils.cpp,  compile  and debug it.
 1. Start Visual Studio Correctly
 2. Open Project/Solution, select test_api.exe.
    ![open test_api.exe as solution](image/testapi.png)
